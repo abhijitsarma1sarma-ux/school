@@ -1,0 +1,44 @@
+school_management_system/
+│
+├── index.php                → Login page
+├── connection.php           → Database connection
+│
+├── admin/
+│   ├── dashboard.php
+│   ├── manage_students.php
+│   ├── manage_teachers.php
+│   ├── manage_classes.php
+│   ├── manage_fees.php
+│   ├── manage_results.php
+│   ├── manage_attendance.php
+│   ├── manage_timetable.php
+│   ├── view_notices.php
+│   └── logout.php
+│
+├── teacher/
+│   ├── dashboard.php
+│   ├── manage_attendance.php
+│   ├── manage_results.php
+│   ├── view_timetable.php
+│   ├── view_students.php
+│   └── logout.php
+│
+├── student/
+│   ├── dashboard.php
+│   ├── view_results.php
+│   ├── view_timetable.php
+│   ├── pay_fee.php
+│   ├── view_notice.php
+│   └── logout.php
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── (profile photos, logo, etc.)
+│
+└── includes/
+    ├── header.php
+    └── footer.php

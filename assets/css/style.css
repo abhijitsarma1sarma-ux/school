@@ -1,0 +1,201 @@
+/* ========================================
+   GLOBAL STYLES
+   ======================================== */
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f5f6fa;
+}
+
+h1, h2, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/*     ======================================
+   BOOTSTRAP OVERRIDES
+   ======================================== */
+
+.card {
+  border: none;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+.alert {
+  border-radius: 8px;
+}
+
+/* ========================================
+   FIXED LAYOUT (HEADER + SIDEBAR)
+   ======================================== */
+
+ /* Sticky topbar visible everywhere */
+    .topbar {
+      background: #127087;
+      color: #fff;
+      padding: 12px 0;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      position: sticky;
+      top: 0;
+      z-index: 9999;
+    }
+    .topbar a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .topbar .brand {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: center;
+    }
+    .topbar .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 6px;
+      object-fit: cover;
+    }
+    .topbar h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+/* Sidebar */
+/* Sidebar Fix */
+.sidebar {
+  width: 250px;
+  background-color: #2a5034;
+  color: #fff;
+  position: fixed;
+  top: 0; /* ✅ now touches header */
+  left: 0;
+  height: 100vh; /* ✅ fills entire screen height */
+  overflow-y: auto; /* scroll if needed */
+  padding-top: 80px; /* ✅ creates space below header text area */
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+  z-index: 150;
+  scrollbar-width: thin;
+  scrollbar-color: #0b5ed7 transparent;
+}
+
+/* ✅ Optional nice scrollbar for Chrome/Edge */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: #0b5ed7;
+  border-radius: 10px;
+}
+
+
+.sidebar h4 {
+  text-align: center;
+  font-weight: 650;
+  margin-bottom: 30px;
+}
+
+.sidebar a {
+  color: #fff;
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.sidebar a:hover {
+  background-color: #0b5ed7;
+}
+
+.sidebar .btn-danger {
+  display: block;
+  margin: 20px;
+  width: calc(100% - 40px) !important; /* override Bootstrap w-75 */
+  max-width: 100%;
+  box-sizing: border-box; /* include padding in width */
+}
+
+/* Main Content */
+.main-content {
+  margin-left: 240px;       /* pushes content to the right of sidebar */
+  margin-top: 10px;         /* ensures space below the header */
+  padding: 25px;
+  background-color: #f5f6fa;
+  min-height: calc(100vh - 70px);
+  overflow-x: auto;
+  transition: all 0.3s ease;
+}
+
+
+
+.main-content h3,
+.main-content h2 {
+  font-weight: 600;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  color: #666;
+  padding: 20px 0;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+/* ========================================
+   RESPONSIVE FIXES
+   ======================================== */
+@media (max-width: 992px) {
+  .sidebar {
+    width: 200px;
+  }
+  .main-content {
+    margin-left: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    position: relative;
+  }
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    top: 0;
+  }
+  .main-content {
+    margin: 0;
+    padding: 20px;
+  }
+}
